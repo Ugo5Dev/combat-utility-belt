@@ -119,19 +119,10 @@
             "name":"Unconscious",
             "icon":"icons/svg/unconscious.svg",
             "referenceId": "@Compendium[combat-utility-belt.conditionsdnd5e.S499QUmXTVx81wk8]",
-            "referenceType": "compendium.journalEntry"
-        },
-        {
-            "name":"Injured",
-            "icon":"icons/svg/blood.svg",
-            "referenceId": "",
-            "referenceType": "compendium.journalEntry"
-        },
-        {
-            "name":"Dead",
-            "icon":"icons/svg/skull.svg",
-            "referenceId": "",
-            "referenceType": "compendium.journalEntry"
+            "referenceType": "compendium.journalEntry",
+            "options": {
+                "overlay": true
+            }
         }
     ]
 }
